@@ -4190,6 +4190,108 @@
    "genre": ""
   }
  ],
+ "toc": [
+  {
+   "id": "masukagami-0001",
+   "t": "序",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0002",
+   "t": "おどろのした",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0008",
+   "t": "新島もり",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0015",
+   "t": "ふぢ衣",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0019",
+   "t": "三神山",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0022",
+   "t": "內野の雪",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0031",
+   "t": "おりゐる雲",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0034",
+   "t": "煙の末々",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0038",
+   "t": "北野の雪",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0042",
+   "t": "山のもみぢ",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0046",
+   "t": "あすか川",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0053",
+   "t": "草まくら",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0058",
+   "t": "老のなみ",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0067",
+   "t": "けふの日影",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0078",
+   "t": "うら千鳥",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0081",
+   "t": "秋のみ山",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0087",
+   "t": "春のわかれ",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0092",
+   "t": "むら時雨",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0099",
+   "t": "久米のさら山",
+   "l": 1
+  },
+  {
+   "id": "masukagami-0108",
+   "t": "月草の花",
+   "l": 1
+  }
+ ],
  "catalog": {
   "work_id": "masukagami",
   "work": "増鏡",
@@ -4201,8 +4303,8 @@
   "chars": 150749,
   "poems": 205,
   "editions": 1,
-  "updated": "2026-11-03",
-  "updated_at": "2026-11-03T05:20:05+09:00",
+  "updated": "2026-11-21",
+  "updated_at": "2026-11-21T17:36:42+09:00",
   "yaku": 114
  }
 }
